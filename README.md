@@ -79,6 +79,7 @@
 | [Composio](https://github.com/ComposioHQ/composio) | 100+ tool integrations |
 | [Exa](https://github.com/exa-labs/exa-js) | Search API para agents |
 | [Browser Use](https://github.com/browser-use/browser-use) | Browser automation para agents |
+| [Altworthy MCP](https://altworthy.com/agents) | Permite ao agente comparar alternativas a serviços das grandes empresas de tecnologia e verificar quem controla cada opção. |
 
 ---
 
